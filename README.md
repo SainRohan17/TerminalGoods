@@ -68,7 +68,7 @@ It ships with **three product categories** (Keyboards, Audio, Desk Gear), a full
 -  **Live cart summary** — subtotal, tax, shipping (with free-shipping threshold), and total ([`CartSummary.tsx`](project-2-wa-catalog/src/components/cart/CartSummary.tsx:1)).
 -  **WhatsApp deep-link checkout** — `buildWaUrl()` produces a fully encoded order message and opens `wa.me/<phone>` ([`whatsapp.ts`](project-2-wa-catalog/src/lib/whatsapp.ts:11)).
 -  **Help desk / Support page** with FAQ accordion, contact channels, and a contact form that posts to WhatsApp ([`support/page.tsx`](project-2-wa-catalog/src/app/support/page.tsx:69)).
-- 🪄 **Reveal-on-scroll animations** via shared `Reveal` wrapper and `useReveal` hook.
+-  **Reveal-on-scroll animations** via shared `Reveal` wrapper and `useReveal` hook.
 -  **Persistent cart** — Zustand `persist` middleware writes to `localStorage` under the `p2-cart-v1` key ([`cart.store.ts`](project-2-wa-catalog/src/store/cart.store.ts:13)).
 -  **Custom design system** — capsule buttons, pill badges, CRT scanlines, paper/coal palette, all in [`globals.css`](project-2-wa-catalog/src/app/globals.css:1).
 

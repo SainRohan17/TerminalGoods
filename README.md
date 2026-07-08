@@ -33,7 +33,7 @@ A retro-industrial, statically-rendered **product catalog + shopping cart** for 
 
 ## 🏠 Overview
 
-**Terminal Goods** is the second project in the [Freelance Portfolio](..). It is a focused, mobile-first storefront aimed at small hardware sellers who would rather close orders in **WhatsApp** than wire up a payments provider.
+**Terminal Goods** is a focused, mobile-first storefront aimed at small hardware sellers who would rather close orders in **WhatsApp** than wire up a payments provider.
 
 The site is:
 
@@ -447,7 +447,7 @@ The project is a standard Next.js 15 App Router app with **no server-side state*
 
 ## 📄 License
 
-This project is provided as a **portfolio / starter template**. The fictional brand "Terminal Goods", the bundled product names, and the placeholder phone number (`+1 (555) 010-0000`) are placeholders. Reuse the architecture freely for any catalog → WhatsApp storefront.
+This project is provided as a **starter template**. The fictional brand "Terminal Goods", the bundled product names, and the placeholder phone number (`+1 (555) 010-0000`) are placeholders. Reuse the architecture freely for any catalog → WhatsApp storefront.
 
 ---
 
